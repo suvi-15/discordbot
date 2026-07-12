@@ -1,0 +1,126 @@
+{
+  "commands": {
+    "help": {
+      "text": "Utilities: help, ping, avatar, spotify, activity, userinfo, serverinfo, remind.",
+      "embeds": [
+        {
+          "title": "Pomoc",
+          "description": "!help - list utilities\n!ping - latency check\n!avatar [user] - show avatar\n!spotify [user] - show Spotify activity\n!activity [user] - show activities\n!userinfo [user] - show user info\n!serverinfo - show server info\n!remind <10m|2h|1d> <message> - set reminder\n!remind list - list reminders\n!remind cancel <id> - cancel reminder",
+          "color": 0,
+          "url": "",
+          "image": "",
+          "thumbnail": "",
+          "footerText": "",
+          "footerIconUrl": "",
+          "authorName": "",
+          "authorIconUrl": "",
+          "fields": []
+        }
+      ]
+    },
+    "ping": {
+      "text": "",
+      "embeds": [
+        {
+          "title": "Pong!",
+          "description": "ping: {apiLatency}ms.",
+          "color": 261306,
+          "url": "",
+          "image": "",
+          "thumbnail": "",
+          "footerText": "",
+          "footerIconUrl": "",
+          "authorName": "",
+          "authorIconUrl": "",
+          "fields": []
+        }
+      ]
+    },
+    "avatar": {
+      "text": "",
+      "embeds": [
+        {
+          "title": "Avatar użytkownika {user.name}",
+          "description": "",
+          "color": 9807270,
+          "url": "",
+          "image": "{avatar.url}",
+          "thumbnail": "",
+          "footerText": "",
+          "footerIconUrl": "",
+          "authorName": "",
+          "authorIconUrl": "",
+          "fields": []
+        }
+      ]
+    },
+    "spotify": {
+      "text": "{spotify.image}",
+      "embeds": []
+    },
+    "activity": {
+      "text": "",
+      "embeds": [
+        {
+          "title": "Aktywności",
+          "description": "{activities}",
+          "color": 16543491,
+          "url": "",
+          "image": "",
+          "thumbnail": "",
+          "footerText": "",
+          "footerIconUrl": "",
+          "authorName": "",
+          "authorIconUrl": "",
+          "fields": [
+            {
+              "name": "gsd",
+              "value": "gea",
+              "inline": false
+            }
+          ]
+        }
+      ]
+    },
+    "userinfo": {
+      "text": "",
+      "embeds": [
+        {
+          "title": "Informacje o {user.name}",
+          "description": "Name: {user.name}\nID: {user.id}\nCreated: {user.createdAt}\nJoined: {user.joinedAt}",
+          "color": 10181046,
+          "url": "",
+          "image": "",
+          "thumbnail": "",
+          "footerText": "",
+          "footerIconUrl": "",
+          "authorName": "",
+          "authorIconUrl": "",
+          "fields": []
+        }
+      ]
+    },
+    "serverinfo": {
+      "text": "",
+      "embeds": [
+        {
+          "title": "Informacje o serwerze",
+          "description": "Name: {guild.name}\nID: {guild.id}\nMembers: {guild.memberCount}\nCreated : {guild.createdAt}\nOwner: {guild.owner}",
+          "color": 0,
+          "url": "",
+          "image": "",
+          "thumbnail": "",
+          "footerText": "",
+          "footerIconUrl": "",
+          "authorName": "",
+          "authorIconUrl": "",
+          "fields": []
+        }
+      ]
+    },
+    "remind": {
+      "text": "Reminder set for {remind.time} from now.",
+      "embeds": []
+    }
+  }
+}

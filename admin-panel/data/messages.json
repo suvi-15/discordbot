@@ -1,0 +1,13 @@
+{
+  "messages": {
+    "help": "Utilities: help, ping, avatar, spotify, activity, userinfo, serverinfo, remind.",
+    "ping": "Pong!"
+  },
+  "embeds": {
+    "info": {
+      "title": "Info",
+      "description": "Edit this embed as needed.",
+      "color": 5763719
+    }
+  }
+}

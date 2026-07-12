@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "triggerChannelId": "1508195603006361711",
+  "categoryId": "1508195448567894137",
+  "nameTemplate": "{user} • VC",
+  "userLimit": 0
+}

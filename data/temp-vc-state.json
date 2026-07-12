@@ -1,0 +1,52 @@
+{
+  "owners": {
+    "1320464818939101360": {
+      "name": "sergiej",
+      "userLimit": 0,
+      "bitrate": 64000,
+      "rtcRegion": null,
+      "locked": false,
+      "overwrites": [
+        {
+          "id": "1508186681524883607",
+          "type": 0,
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "id": "1508198861389435002",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        },
+        {
+          "id": "1320464818939101360",
+          "type": 1,
+          "allow": "300943120",
+          "deny": "0"
+        }
+      ]
+    },
+    "686600707637248045": {
+      "name": "Suvi • VC",
+      "userLimit": 0,
+      "bitrate": 64000,
+      "rtcRegion": null,
+      "locked": false,
+      "overwrites": [
+        {
+          "id": "1508186681524883607",
+          "type": 0,
+          "allow": "3146752",
+          "deny": "0"
+        },
+        {
+          "id": "686600707637248045",
+          "type": 1,
+          "allow": "300943120",
+          "deny": "0"
+        }
+      ]
+    }
+  }
+}

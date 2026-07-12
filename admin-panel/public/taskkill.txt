@@ -1,0 +1,4 @@
+Get-NetTCPConnection -LocalPort 3001 | Select-Object -Property OwningProcess
+taskkill /PID <PID> /F
+
+Get-CimInstance Win32_Process -Filter "name = 'node.exe'" | Where-Object { $_.CommandLine -like "*src/index.js*" } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }

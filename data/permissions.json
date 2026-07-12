@@ -1,0 +1,52 @@
+{
+  "admin": {
+    "roles": [],
+    "users": []
+  },
+  "dj": {
+    "roles": [],
+    "users": []
+  },
+  "ban": {
+    "roles": [],
+    "users": []
+  },
+  "kick": {
+    "roles": [],
+    "users": []
+  },
+  "mute": {
+    "roles": [],
+    "users": []
+  },
+  "warn": {
+    "roles": [
+      "1508188361674985575",
+      "1508188233480147145",
+      "1524388166419611688"
+    ],
+    "users": []
+  },
+  "purge": {
+    "roles": [],
+    "users": []
+  },
+  "lock": {
+    "roles": [
+      "1524388166419611688"
+    ],
+    "users": []
+  },
+  "unlock": {
+    "roles": [],
+    "users": []
+  },
+  "sticky": {
+    "roles": [],
+    "users": []
+  },
+  "tickets": {
+    "roles": [],
+    "users": []
+  }
+}

@@ -1,0 +1,38 @@
+Variables library
+
+General
+- {user.tag}        User tag (name#0001)
+- {user.id}         User ID
+- {user.name}       Username
+- {user.mention}    Mention string
+- {user.createdAt}  Account creation date
+- {user.joinedAt}   Server join date (if available)
+- {guild.name}      Server name
+- {guild.id}        Server ID
+- {guild.memberCount}  Member count
+- {guild.createdAt} Server creation date
+- {guild.owner}     Server owner tag
+- {channel.name}    Channel name
+- {channel.id}      Channel ID
+- {prefix}          Command prefix
+
+Ping
+- {latency}         Message latency (ms)
+- {apiLatency}      WebSocket ping (ms)
+
+Presence / Activity
+- {displayName}     Member display name
+- {activities}      Activity list (text)
+
+Avatar
+- {avatar.url}      Avatar URL
+
+Spotify
+- {spotify.track}   Track name
+- {spotify.artist}  Artist name
+- {spotify.album}   Album name
+- {spotify.image}   Spotify image attachment (use in embed image field)
+
+Remind
+- {remind.time}     Parsed time value
+- {remind.message}  Reminder message

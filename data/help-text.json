@@ -1,0 +1,70 @@
+{
+  "title": "Pomoc",
+  "description": "Wybierz kategorię poniżej, aby przełączyć widok i zobaczyć dostępne komendy w tej sekcji.",
+  "emptySlash": "Brak komend slash w tej kategorii.",
+  "totalLabel": "{count} komend",
+  "footer": "Przełączanie kategorii działa tylko dla osoby, która wywołała helpa.",
+  "categoryButtons": {
+    "utilities": "Narzędzia",
+    "moderation": "Moderacja",
+    "music": "Muzyka",
+    "xp": "XP"
+  },
+  "commandTexts": {
+    "utilities": {
+      "/activity": "Pokazuje aktywności wskazanego użytkownika.",
+      "/avatar": "Wyświetla avatar użytkownika.",
+      "/help": "Wyświetla pomoc z kategoriami i opisami komend.",
+      "/ping": "Sprawdza opóźnienie bota.",
+      "/remind": "Ustawia, pokazuje lub anuluje przypomnienia.",
+      "/serverinfo": "Pokazuje informacje o serwerze.",
+      "/spotify": "Pokazuje kartę Spotify użytkownika.",
+      "/userinfo": "Pokazuje informacje o użytkowniku."
+    },
+    "moderation": {
+      "/ban": "Banuje użytkownika z serwera.",
+      "/kick": "Wyrzuca użytkownika z serwera.",
+      "/lock": "Blokuje kanał przed pisaniem.",
+      "/mute": "Nadaje timeout użytkownikowi.",
+      "/purge": "Usuwa wiadomości z kanału.",
+      "/sticky": "Zarządza sticky wiadomościami.",
+      "/unlock": "Odblokowuje kanał.",
+      "/warn": "Zarządza ostrzeżeniami użytkowników."
+    },
+    "music": {
+      "/play": "Odtwarza utwór lub playlistę.",
+      "/pause": "Wstrzymuje odtwarzanie.",
+      "/resume": "Wznawia odtwarzanie.",
+      "/skip": "Pomija bieżący utwór.",
+      "/stop": "Zatrzymuje odtwarzanie i czyści kolejkę.",
+      "/queue": "Pokazuje kolejkę odtwarzania.",
+      "/nowplaying": "Pokazuje aktualnie grany utwór.",
+      "/search": "Wyszukuje muzykę.",
+      "/volume": "Zmienia głośność odtwarzania.",
+      "/lyrics": "Pobiera tekst piosenki.",
+      "/loop": "Włącza lub wyłącza zapętlanie utworu.",
+      "/loopq": "Włącza lub wyłącza zapętlanie kolejki.",
+      "/shuffle": "Miesza kolejkę.",
+      "/replay": "Odtwarza utwór od początku.",
+      "/previous": "Wraca do poprzedniego utworu.",
+      "/skipto": "Przeskakuje do konkretnego utworu w kolejce.",
+      "/seek": "Przewija odtwarzanie do wskazanego czasu.",
+      "/move": "Przenosi utwór na inne miejsce w kolejce.",
+      "/clean": "Usuwa określoną liczbę utworów z kolejki.",
+      "/clear": "Czyści kolejkę.",
+      "/save": "Zapisuje aktualną kolejkę.",
+      "/filters": "Włącza lub wyłącza filtr audio.",
+      "/summon": "Dołącza bota do kanału głosowego.",
+      "/247": "Włącza tryb 24/7.",
+      "/autoqueue": "Automatycznie dodaje utwory do kolejki.",
+      "/autopause": "Automatycznie pauzuje odtwarzanie.",
+      "/autoleave": "Automatycznie rozłącza bota."
+    },
+    "xp": {
+      "/level": "Pokazuje poziom i postęp XP użytkownika.",
+      "/scoreboard": "Pokazuje ranking XP na serwerze.",
+      "/xp": "Zarządza XP użytkowników i ustawieniami systemu.",
+      "/rangi": "Pokazuje listę rang XP."
+    }
+  }
+}
